@@ -1,0 +1,7 @@
+.{
+    .name = .fwzone_update_ipv6_prefix,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{""},
+    .fingerprint = 0xd8acd3dbd1ee5c17,
+}
