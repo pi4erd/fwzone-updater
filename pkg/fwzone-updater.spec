@@ -23,6 +23,7 @@ zig build -Doptimize=ReleaseSafe -Dcpu=baseline
 install -Dm755 zig-out/bin/fwzone-updater       %{buildroot}%{_bindir}/fwzone-updater
 install -Dm644 systemd/fwzone-updater.service   %{buildroot}%{_unitdir}/fwzone-updater.service
 install -Dm644 systemd/fwzone-updater.timer     %{buildroot}%{_unitdir}/fwzone-updater.timer
+install -Dm644 default.conf                     %{buildroot}%{_sysconfdir}/fwzone-updater.conf
 
 %post
 %systemd_post fwzone-updater.timer
@@ -35,3 +36,4 @@ install -Dm644 systemd/fwzone-updater.timer     %{buildroot}%{_unitdir}/fwzone-u
 %{_bindir}/fwzone-updater
 %{_unitdir}/fwzone-updater.service
 %{_unitdir}/fwzone-updater.timer
+%config(noreplace) %{_sysconfdir}/fwzone-updater.conf

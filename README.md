@@ -21,4 +21,5 @@ installed the program, in `/etc/fwzone-updater.conf`.
 
 ## License
 
+All source files in this repository are licensed under MIT license.
 See [LICENSE.txt](LICENSE.txt)
