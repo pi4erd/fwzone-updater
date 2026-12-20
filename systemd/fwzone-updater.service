@@ -1,0 +1,8 @@
+[Unit]
+Description=Sync firewalld zone source with the interface's IPv6 GUA prefix
+After=firewalld.service
+Wants=firewalld.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/fwzone -c /etc/fwzone-updater.conf
