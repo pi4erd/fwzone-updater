@@ -67,7 +67,7 @@ pub const Ip6AddrPrefix = struct {
 
         var result: Ip6AddrPrefix = .{
             .v6 = self.v6,
-            .bits = self.bits,
+            .bits = prefix_bits,
         };
 
         for (0..mask.len) |i| {
