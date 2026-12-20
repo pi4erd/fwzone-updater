@@ -5,4 +5,4 @@ Wants=firewalld.service
 
 [Service]
 Type=oneshot
-ExecStart=/usr/bin/fwzone -c /etc/fwzone-updater.conf
+ExecStart=/usr/bin/fwzone-updater -c /etc/fwzone-updater.conf
